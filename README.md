@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Vinayak1806/DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/Vinayak1806/DSA-Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0206-reverse-linked-list](https://github.com/Vinayak1806/DSA-Practice/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Vinayak1806/DSA-Practice/tree/master/0509-fibonacci-number) |
@@ -247,6 +248,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Vinayak1806/DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0007-reverse-integer](https://github.com/Vinayak1806/DSA-Practice/tree/master/0007-reverse-integer) |
 | [0069-sqrtx](https://github.com/Vinayak1806/DSA-Practice/tree/master/0069-sqrtx) |
 | [0202-happy-number](https://github.com/Vinayak1806/DSA-Practice/tree/master/0202-happy-number) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0002-add-two-numbers](https://github.com/Vinayak1806/DSA-Practice/tree/master/0002-add-two-numbers) |
 | [0024-swap-nodes-in-pairs](https://github.com/Vinayak1806/DSA-Practice/tree/master/0024-swap-nodes-in-pairs) |
 | [0092-reverse-linked-list-ii](https://github.com/Vinayak1806/DSA-Practice/tree/master/0092-reverse-linked-list-ii) |
 | [0141-linked-list-cycle](https://github.com/Vinayak1806/DSA-Practice/tree/master/0141-linked-list-cycle) |
